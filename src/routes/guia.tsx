@@ -6,7 +6,7 @@ import { GuiaCVCard } from "@/components/GuiaCVCard";
 export const Route = createFileRoute("/guia")({
   head: () => ({
     meta: [
-      { title: "CV que Conecta — Guía digital | Persona" },
+      { title: "CV que Conecta — Guía digital | Personna" },
       { name: "description", content: "La guía digital para armar un CV que sí consigue entrevistas. Pago Móvil en Venezuela." },
       { property: "og:title", content: "CV que Conecta — Guía digital" },
       { property: "og:description", content: "Aprende a armar un CV que sí consigue entrevistas. Guía digital descargable." },

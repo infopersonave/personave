@@ -6,13 +6,13 @@ import { DemoForm } from "@/components/DemoForm";
 export const Route = createFileRoute("/empresas")({
   head: () => ({
     meta: [
-      { title: "Persona para Empresas — Talento validado en Venezuela" },
+      { title: "Personna para Empresas — Talento validado en Venezuela" },
       {
         name: "description",
         content:
           "Reduce tu tiempo de contratación en 60%. Accede a profesionales venezolanos pre-filtrados y listos para trabajar.",
       },
-      { property: "og:title", content: "Persona para Empresas" },
+      { property: "og:title", content: "Personna para Empresas" },
       { property: "og:description", content: "Recibe shortlists de candidatos validados en 48-72 horas." },
     ],
   }),
@@ -93,7 +93,7 @@ function Empresas() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-4xl md:text-5xl font-bold">
-              ¿Por qué <span className="text-gradient">Persona</span> para empresas?
+              ¿Por qué <span className="text-gradient">Personna</span> para empresas?
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">Contratación más rápida, eficiente y humana</p>
           </div>

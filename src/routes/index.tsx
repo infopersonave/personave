@@ -10,9 +10,9 @@ import { GuiaCVCard } from "@/components/GuiaCVCard";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Persona — La nueva red de talento en Venezuela" },
+      { title: "Personna — La nueva red de talento en Venezuela" },
       { name: "description", content: "Conectamos empresas con personas correctas. Talento validado, contratación humana, oportunidades reales en Venezuela." },
-      { property: "og:title", content: "Persona — Red de talento en Venezuela" },
+      { property: "og:title", content: "Personna — Red de talento en Venezuela" },
       { property: "og:description", content: "Conectamos empresas con personas correctas. Talento validado, contratación humana, oportunidades reales." },
     ],
   }),
@@ -158,7 +158,7 @@ function Index() {
       <section className="py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <h2 className="text-4xl md:text-5xl font-bold">¿Por qué <span className="text-gradient">Persona</span>?</h2>
+            <h2 className="text-4xl md:text-5xl font-bold">¿Por qué <span className="text-gradient">Personna</span>?</h2>
             <p className="mt-4 text-lg text-muted-foreground">No somos una bolsa de empleo tradicional</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">

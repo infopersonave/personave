@@ -7,9 +7,9 @@ import { CVUpload } from "@/components/CVUpload";
 export const Route = createFileRoute("/damnificados/candidato")({
   head: () => ({
     meta: [
-      { title: "Persona — Registro candidato damnificado" },
-      { name: "description", content: "Sube tu CV y regístrate en Persona como candidato afectado por el terremoto." },
-      { property: "og:title", content: "Candidato damnificado — Persona" },
+      { title: "Personna — Registro candidato damnificado" },
+      { name: "description", content: "Sube tu CV y regístrate en Personna como candidato afectado por el terremoto." },
+      { property: "og:title", content: "Candidato damnificado — Personna" },
       { property: "og:description", content: "Registro para profesionales afectados por el terremoto con CV o experiencia formal." },
     ],
   }),

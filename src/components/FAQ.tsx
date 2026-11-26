@@ -2,8 +2,8 @@ import { useState } from "react";
 import { Plus } from "lucide-react";
 
 const items = [
-  { q: "¿Cuánto cuesta usar Persona?", a: "Para profesionales, Persona es 100% gratis. Las empresas pagan por acceder a talento validado." },
-  { q: "¿Qué hace diferente a Persona?", a: "No somos una bolsa de empleo tradicional. Validamos cada perfil, hacemos matching humano y nos enfocamos en calidad sobre cantidad." },
+  { q: "¿Cuánto cuesta usar Personna?", a: "Para profesionales, Personna es 100% gratis. Las empresas pagan por acceder a talento validado." },
+  { q: "¿Qué hace diferente a Personna?", a: "No somos una bolsa de empleo tradicional. Validamos cada perfil, hacemos matching humano y nos enfocamos en calidad sobre cantidad." },
   { q: "¿Cuánto tarda el proceso?", a: "La validación toma 24-48 horas. Una vez validado, comenzamos a conectarte con oportunidades inmediatamente." },
   { q: "¿Solo para Venezuela?", a: "Actualmente enfocados en Venezuela, pero trabajamos con empresas que contratan remoto desde LATAM." },
   { q: "¿Qué tipo de empresas contratan aquí?", a: "Desde startups tech hasta empresas establecidas. Todas validadas y con cultura de trabajo moderna." },

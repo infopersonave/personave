@@ -6,9 +6,9 @@ import { Footer } from "@/components/Footer";
 export const Route = createFileRoute("/damnificados/")({
   head: () => ({
     meta: [
-      { title: "Persona — Registro para damnificados del terremoto" },
+      { title: "Personna — Registro para damnificados del terremoto" },
       { name: "description", content: "Si fuiste afectado por el terremoto y buscas trabajo, elige tu ruta de registro." },
-      { property: "og:title", content: "Registro damnificados — Persona" },
+      { property: "og:title", content: "Registro damnificados — Personna" },
       { property: "og:description", content: "Elige la opción que mejor describa tu perfil profesional." },
     ],
   }),
