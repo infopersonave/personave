@@ -1,0 +1,2 @@
+## Brand assets
+- Use the shared Logo component with CDN asset pointers for uploaded logos and a local 64px favicon derived from the same asset, so all placements stay consistent without shipping oversized uploads.

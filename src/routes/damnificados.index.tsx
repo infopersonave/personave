@@ -7,6 +7,8 @@ export const Route = createFileRoute("/damnificados/")({
   head: () => ({
     meta: [
       { title: "Personna — Registro para damnificados del terremoto" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "description", content: "Si fuiste afectado por el terremoto y buscas trabajo, elige tu ruta de registro." },
       { property: "og:title", content: "Registro damnificados — Personna" },
       { property: "og:description", content: "Elige la opción que mejor describa tu perfil profesional." },

@@ -9,9 +9,11 @@ import { submitDamnificado } from "@/lib/forms.functions";
 export const Route = createFileRoute("/damnificados/informal")({
   head: () => ({
     meta: [
-      { title: "Personna — Registro para damnificados del terremoto" },
+      { title: "Personna — Registro de experiencia laboral para damnificados" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "description", content: "Si fuiste afectado por el terremoto y buscas trabajo, regístrate aquí. Te conectamos con oportunidades reales." },
-      { property: "og:title", content: "Registro damnificados — Personna" },
+      { property: "og:title", content: "Experiencia laboral para damnificados — Personna" },
       { property: "og:description", content: "Registro rápido y gratuito para personas afectadas por el terremoto que buscan trabajo." },
     ],
   }),

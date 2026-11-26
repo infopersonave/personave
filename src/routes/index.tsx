@@ -11,6 +11,8 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Personna — La nueva red de talento en Venezuela" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "description", content: "Conectamos empresas con personas correctas. Talento validado, contratación humana, oportunidades reales en Venezuela." },
       { property: "og:title", content: "Personna — Red de talento en Venezuela" },
       { property: "og:description", content: "Conectamos empresas con personas correctas. Talento validado, contratación humana, oportunidades reales." },

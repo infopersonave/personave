@@ -8,6 +8,8 @@ export const Route = createFileRoute("/damnificados/candidato")({
   head: () => ({
     meta: [
       { title: "Personna — Registro candidato damnificado" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "description", content: "Sube tu CV y regístrate en Personna como candidato afectado por el terremoto." },
       { property: "og:title", content: "Candidato damnificado — Personna" },
       { property: "og:description", content: "Registro para profesionales afectados por el terremoto con CV o experiencia formal." },
